@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-10T04:38:43+08:00",
+  "generated_at": "2026-12-10T09:39:07+08:00",
   "project": {
     "name": "McDiff",
     "tagline": "给麦当劳菜单建一个 git 仓库",
     "repo": "https://github.com/Chendykjx/mcdiff"
   },
   "totals": {
-    "snapshots": 162,
+    "snapshots": 163,
     "stores": 1,
     "skus_tracked": 265,
-    "gone": 64,
+    "gone": 60,
     "price_up": 124,
     "price_down": 111,
-    "added": 3603,
-    "removed": 3616,
-    "real_changes": 643,
-    "rotation_changes": 7058,
+    "added": 3669,
+    "removed": 3673,
+    "real_changes": 645,
+    "rotation_changes": 7181,
     "synthetic": true
   },
   "stores": [
     {
       "storeCode": "1420576",
       "storeName": "麦当劳深圳湾一店餐厅",
-      "snapshots": 162,
+      "snapshots": 163,
       "first_at": "2026-09-26T12:00:00+08:00",
-      "last_at": "2026-12-10T04:38:43+08:00",
+      "last_at": "2026-12-10T09:39:07+08:00",
       "synthetic_days": 29
     }
   ],
@@ -1972,6 +1972,18 @@
       "synthetic": false,
       "meal_count": 68,
       "checksum": "sha256:018d9ad7d347abdef56e9438670815da"
+    },
+    {
+      "id": "1420576-2026-12-10T09:39:07",
+      "index": 162,
+      "store": "1420576",
+      "storeName": "麦当劳深圳湾一店餐厅",
+      "captured_at": "2026-12-10T09:39:07+08:00",
+      "daypart": "breakfast",
+      "daypart_label": "早餐",
+      "synthetic": false,
+      "meal_count": 77,
+      "checksum": "sha256:37a71590ef005f8e29029d08c027f9c1"
     }
   ],
   "detail": [
@@ -150406,6 +150418,782 @@
           ]
         }
       ]
+    },
+    {
+      "id": "1420576-2026-12-10T09:39:07",
+      "meals": {
+        "5022": [
+          "猪柳蛋麦满分",
+          1800,
+          "麦满分系列",
+          [
+            "单品",
+            "人气产品"
+          ]
+        ],
+        "5024": [
+          "猪柳麦满分",
+          1400,
+          "麦满分系列",
+          [
+            "单品"
+          ]
+        ],
+        "2430": [
+          "【美汁源】“黄金橙橙”",
+          1300,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "9900008094": [
+          "吉士蛋麦满分组合",
+          720,
+          "6折起 早餐卡专区",
+          [
+            "二件套"
+          ]
+        ],
+        "507328": [
+          "麦咖啡™热奶铁中杯",
+          1390,
+          "饮品",
+          [
+            "热饮",
+            "更奶更浓"
+          ]
+        ],
+        "522166": [
+          "枫糖风味厚松饼猪柳蛋堡",
+          2200,
+          "厚松饼堡 系列",
+          [
+            "单品",
+            "咸甜美味"
+          ]
+        ],
+        "522167": [
+          "枫糖风味厚松饼猪柳堡",
+          1800,
+          "厚松饼堡 系列",
+          [
+            "单品",
+            "咸甜美味"
+          ]
+        ],
+        "507368": [
+          "麦咖啡™热美式中杯",
+          1190,
+          "饮品",
+          [
+            "热饮"
+          ]
+        ],
+        "1254": [
+          "火腿扒麦满分",
+          1000,
+          "麦满分系列",
+          [
+            "单品"
+          ]
+        ],
+        "9900003429": [
+          "图林根香肠早安营养卷组合",
+          1140,
+          "早安营养卷",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003428": [
+          "火腿扒早安营养卷组合",
+          1110,
+          "6折起 早餐卡专区",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003504": [
+          "双层原味板烧鸡腿麦满分组合",
+          1320,
+          "麦满分系列",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003425": [
+          "猪柳炒双蛋堡组合",
+          1260,
+          "炒双蛋堡 系列",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003469": [
+          "图林根香肠早安营养卷套餐",
+          1440,
+          "早安营养卷",
+          [
+            "三件套"
+          ]
+        ],
+        "9900003424": [
+          "原味板烧鸡腿炒双蛋堡组合",
+          1260,
+          "6折起 早餐卡专区",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003468": [
+          "火腿扒早安营养卷套餐",
+          1410,
+          "早安营养卷",
+          [
+            "三件套"
+          ]
+        ],
+        "522081": [
+          "经典布朗尼风味麦旋风",
+          1650,
+          "小食甜品 /其他",
+          [
+            "上新",
+            "第二份半价"
+          ]
+        ],
+        "3755": [
+          "纯牛奶(盒装)",
+          1050,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "9900003423": [
+          "猪柳麦满分组合",
+          1020,
+          "麦满分系列",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003466": [
+          "原味板烧鸡腿炒双蛋堡套餐",
+          1560,
+          "炒双蛋堡 系列",
+          [
+            "三件套"
+          ]
+        ],
+        "3757": [
+          "纯悦",
+          750,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "9900003465": [
+          "猪柳炒双蛋堡套餐",
+          1560,
+          "炒双蛋堡 系列",
+          [
+            "三件套"
+          ]
+        ],
+        "513112": [
+          "火腿扒早安营养卷",
+          1550,
+          "早安营养卷",
+          [
+            "单品"
+          ]
+        ],
+        "6362": [
+          "100% 苹果汁(盒装)",
+          1150,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "510041": [
+          "冰牛奶中杯",
+          1900,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "513113": [
+          "图林根香肠早安营养卷",
+          1600,
+          "早安营养卷",
+          [
+            "单品"
+          ]
+        ],
+        "521315": [
+          "芝芝火腿扒堡",
+          1300,
+          "早餐堡",
+          [
+            "人气产品"
+          ]
+        ],
+        "3010": [
+          "雪碧",
+          950,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "9900016733": [
+          "高达芝士蛋堡套餐",
+          1140,
+          "早餐堡",
+          []
+        ],
+        "521998": [
+          "高达芝士蛋堡",
+          1300,
+          "早餐堡",
+          [
+            "新品上市"
+          ]
+        ],
+        "9900016732": [
+          "9.9元超值早餐两件套",
+          990,
+          "人气热卖",
+          [
+            "主食可选"
+          ]
+        ],
+        "9900017156": [
+          "枫糖风味厚松饼猪柳堡三件套",
+          1554,
+          "厚松饼堡 系列",
+          [
+            "三件套"
+          ]
+        ],
+        "9900017155": [
+          "枫糖风味厚松饼猪柳蛋堡三件套",
+          1794,
+          "人气热卖",
+          [
+            "三件套"
+          ]
+        ],
+        "2631": [
+          "脆香油条",
+          850,
+          "小食甜品 /其他",
+          [
+            "小食"
+          ]
+        ],
+        "9900017152": [
+          "枫糖风味厚松饼猪柳堡两件套",
+          1260,
+          "厚松饼堡 系列",
+          [
+            "二件套"
+          ]
+        ],
+        "9900017151": [
+          "枫糖风味厚松饼猪柳蛋堡两件套",
+          1500,
+          "厚松饼堡 系列",
+          [
+            "二件套"
+          ]
+        ],
+        "507394": [
+          "牛奶",
+          1900,
+          "麦咖啡™",
+          [
+            "其他"
+          ]
+        ],
+        "9900012729": [
+          "脆香油条组合",
+          660,
+          "6折起 早餐卡专区",
+          []
+        ],
+        "9900003453": [
+          "吉士蛋麦满分套餐",
+          1020,
+          "麦满分系列",
+          [
+            "三件套"
+          ]
+        ],
+        "9900008745": [
+          "新地",
+          1200,
+          "小食甜品 /其他",
+          [
+            "冰淇淋",
+            "第二份半价"
+          ]
+        ],
+        "9900003451": [
+          "大脆鸡扒麦满分套餐",
+          1080,
+          "6折起 早餐卡专区",
+          [
+            "三件套"
+          ]
+        ],
+        "9900003493": [
+          "原味板烧鸡腿麦满分组合",
+          1080,
+          "6折起 早餐卡专区",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003491": [
+          "猪柳蛋麦满分组合",
+          1260,
+          "麦满分系列",
+          [
+            "二件套"
+          ]
+        ],
+        "515520": [
+          "怡泉+C",
+          1150,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "9900011873": [
+          "芝芝火腿扒堡套餐",
+          1140,
+          "早餐堡",
+          []
+        ],
+        "1088": [
+          "优品豆浆",
+          950,
+          "饮品",
+          [
+            "热饮"
+          ]
+        ],
+        "515280": [
+          "阳光柠檬红茶",
+          950,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "9900013411": [
+          "精选麦满分套餐",
+          1560,
+          "麦满分系列",
+          [
+            "麦金卡同享"
+          ]
+        ],
+        "502773": [
+          "猪柳炒双蛋堡",
+          1800,
+          "炒双蛋堡 系列",
+          [
+            "单品"
+          ]
+        ],
+        "9900016730": [
+          "14.9元超值早餐两件套",
+          1490,
+          "人气热卖",
+          [
+            "主食可选"
+          ]
+        ],
+        "522022": [
+          "好柿多多雪冰",
+          990,
+          "麦咖啡™",
+          [
+            "限定特惠"
+          ]
+        ],
+        "9900003728": [
+          "脆香油条豆浆组合",
+          1700,
+          "小食甜品 /其他",
+          [
+            "小食"
+          ]
+        ],
+        "9900003449": [
+          "火腿扒麦满分套餐",
+          1020,
+          "麦满分系列",
+          [
+            "三件套"
+          ]
+        ],
+        "9900008751": [
+          "可乐",
+          950,
+          "饮品",
+          [
+            "冷饮"
+          ]
+        ],
+        "6800": [
+          "原味板烧鸡腿麦满分",
+          1500,
+          "麦满分系列",
+          [
+            "单品"
+          ]
+        ],
+        "9900008752": [
+          "派",
+          850,
+          "小食甜品 /其他",
+          [
+            "派",
+            "第二份优惠"
+          ]
+        ],
+        "4989": [
+          "双层原味板烧鸡腿麦满分",
+          1900,
+          "麦满分系列",
+          [
+            "单品"
+          ]
+        ],
+        "4825": [
+          "脆薯饼",
+          850,
+          "小食甜品 /其他",
+          [
+            "小食"
+          ]
+        ],
+        "9900008754": [
+          "经典麦旋风",
+          1550,
+          "小食甜品 /其他",
+          [
+            "冰淇淋",
+            "第二份半价"
+          ]
+        ],
+        "515837": [
+          "圆筒冰淇淋",
+          500,
+          "小食甜品 /其他",
+          [
+            "冰淇淋",
+            "第二份半价"
+          ]
+        ],
+        "521817": [
+          "【美汁源】“多汁柠柠”",
+          1200,
+          "饮品",
+          [
+            "上新",
+            "清爽上新"
+          ]
+        ],
+        "514700": [
+          "原味板烧鸡腿炒双蛋堡",
+          1800,
+          "炒双蛋堡 系列",
+          [
+            "单品"
+          ]
+        ],
+        "520689": [
+          "鲜萃咖啡",
+          950,
+          "麦咖啡™",
+          [
+            "麦咖啡™咖啡",
+            "鲜萃咖啡"
+          ]
+        ],
+        "507409": [
+          "麦咖啡™奶铁",
+          1390,
+          "人气热卖",
+          [
+            "更奶更浓"
+          ]
+        ],
+        "3505": [
+          "锡兰红茶",
+          1150,
+          "饮品",
+          [
+            "热饮"
+          ]
+        ],
+        "505235": [
+          "德式图林根香肠",
+          950,
+          "小食甜品 /其他",
+          [
+            "小食"
+          ]
+        ],
+        "507411": [
+          "麦咖啡™美式",
+          1190,
+          "麦咖啡™",
+          [
+            "限定特惠"
+          ]
+        ],
+        "9900003459": [
+          "双层原味板烧鸡腿麦满分套餐",
+          1620,
+          "麦满分系列",
+          [
+            "三件套"
+          ]
+        ],
+        "9900003458": [
+          "猪柳蛋麦满分套餐",
+          1560,
+          "人气热卖",
+          [
+            "三件套"
+          ]
+        ],
+        "5888": [
+          "吉士蛋麦满分",
+          1000,
+          "麦满分系列",
+          [
+            "单品"
+          ]
+        ],
+        "9900003457": [
+          "原味板烧鸡腿麦满分套餐",
+          1380,
+          "麦满分系列",
+          [
+            "三件套"
+          ]
+        ],
+        "5889": [
+          "大脆鸡扒麦满分",
+          1100,
+          "麦满分系列",
+          [
+            "单品"
+          ]
+        ],
+        "4437": [
+          "玉米杯",
+          1300,
+          "小食甜品 /其他",
+          [
+            "小食"
+          ]
+        ],
+        "9900003456": [
+          "火腿扒麦满分组合",
+          720,
+          "麦满分系列",
+          [
+            "二件套"
+          ]
+        ],
+        "515946": [
+          "浓浓黑巧（冰/热）",
+          1390,
+          "人气热卖",
+          [
+            "限定特惠"
+          ]
+        ],
+        "9900003455": [
+          "大脆鸡扒麦满分组合",
+          780,
+          "麦满分系列",
+          [
+            "二件套"
+          ]
+        ],
+        "9900003454": [
+          "猪柳麦满分套餐",
+          1320,
+          "麦满分系列",
+          [
+            "三件套"
+          ]
+        ]
+      },
+      "categories": [
+        {
+          "name": "人气热卖",
+          "codes": [
+            "9900016732",
+            "9900016730",
+            "9900017155",
+            "9900003458",
+            "515946",
+            "507409"
+          ]
+        },
+        {
+          "name": "6折起 早餐卡专区",
+          "codes": [
+            "9900012729",
+            "9900008094",
+            "9900003493",
+            "9900003451",
+            "9900003428",
+            "9900003424",
+            "9900003458"
+          ]
+        },
+        {
+          "name": "麦满分系列",
+          "codes": [
+            "9900003458",
+            "9900003457",
+            "9900003451",
+            "9900003459",
+            "9900003449",
+            "9900003453",
+            "9900003454",
+            "9900013411",
+            "9900003491",
+            "9900003493",
+            "9900003455",
+            "9900003504",
+            "9900003456",
+            "9900008094",
+            "9900003423",
+            "5022",
+            "6800",
+            "5889",
+            "4989",
+            "1254",
+            "5888",
+            "5024"
+          ]
+        },
+        {
+          "name": "早餐堡",
+          "codes": [
+            "9900016733",
+            "9900011873",
+            "521998",
+            "521315"
+          ]
+        },
+        {
+          "name": "超值 早餐两件套",
+          "codes": [
+            "9900016732",
+            "9900016730"
+          ]
+        },
+        {
+          "name": "厚松饼堡 系列",
+          "codes": [
+            "9900017155",
+            "9900017156",
+            "9900017151",
+            "9900017152",
+            "522166",
+            "522167"
+          ]
+        },
+        {
+          "name": "麦咖啡™",
+          "codes": [
+            "522022",
+            "515946",
+            "507411",
+            "507409",
+            "520689",
+            "507394"
+          ]
+        },
+        {
+          "name": "炒双蛋堡 系列",
+          "codes": [
+            "9900003466",
+            "9900003465",
+            "9900003424",
+            "9900003425",
+            "514700",
+            "502773"
+          ]
+        },
+        {
+          "name": "早安营养卷",
+          "codes": [
+            "9900003468",
+            "9900003469",
+            "9900003428",
+            "9900003429",
+            "513112",
+            "513113"
+          ]
+        },
+        {
+          "name": "小食甜品 /其他",
+          "codes": [
+            "522081",
+            "4825",
+            "505235",
+            "2631",
+            "4437",
+            "9900003728",
+            "9900008752",
+            "9900008754",
+            "515837",
+            "9900008745"
+          ]
+        },
+        {
+          "name": "饮品",
+          "codes": [
+            "521817",
+            "1088",
+            "520689",
+            "507328",
+            "507368",
+            "507394",
+            "3505",
+            "2430",
+            "6362",
+            "3755",
+            "507411",
+            "507409",
+            "510041",
+            "515280",
+            "515520",
+            "3010",
+            "9900008751",
+            "3757"
+          ]
+        }
+      ]
     }
   ],
   "diffs": [
@@ -215041,12 +215829,12 @@
       "beType": 1,
       "orderType": 1
     },
-    "generated_at": "2026-12-10T04:38:43+08:00",
-    "snapshot_count": 162,
+    "generated_at": "2026-12-10T09:39:07+08:00",
+    "snapshot_count": 163,
     "stats": {
       "tracked": 265,
-      "alive": 201,
-      "gone": 64,
+      "alive": 205,
+      "gone": 60,
       "synthetic": true
     },
     "items": [
@@ -215133,91 +215921,6 @@
         "price_changes": [],
         "dayparts": [
           "late-night"
-        ],
-        "epitaph": "如果你还记得它，它就没有真正下架。",
-        "synthetic": false
-      },
-      {
-        "code": "507328",
-        "name": "麦咖啡™热奶铁中杯",
-        "category": "饮品",
-        "tags": [
-          "热饮",
-          "更奶更浓"
-        ],
-        "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250521/product/MS_507328_320.png",
-        "status": "gone",
-        "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-08T08:40:26+08:00",
-        "days_alive": 45,
-        "first_price_cents": 1390,
-        "last_price_cents": 1390,
-        "price_changes": [],
-        "dayparts": [
-          "breakfast"
-        ],
-        "epitaph": "它把位置让给了下一位联名款。",
-        "synthetic": false
-      },
-      {
-        "code": "507368",
-        "name": "麦咖啡™热美式中杯",
-        "category": "饮品",
-        "tags": [
-          "热饮"
-        ],
-        "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250521/product/MS_507368_320.png",
-        "status": "gone",
-        "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-08T08:40:26+08:00",
-        "days_alive": 45,
-        "first_price_cents": 1190,
-        "last_price_cents": 1190,
-        "price_changes": [],
-        "dayparts": [
-          "breakfast"
-        ],
-        "epitaph": "它曾经也是「今日推荐」里的一员。",
-        "synthetic": false
-      },
-      {
-        "code": "510041",
-        "name": "冰牛奶中杯",
-        "category": "饮品",
-        "tags": [
-          "冷饮"
-        ],
-        "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_510041_320.png",
-        "status": "gone",
-        "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-08T08:40:26+08:00",
-        "days_alive": 45,
-        "first_price_cents": 1900,
-        "last_price_cents": 1900,
-        "price_changes": [],
-        "dayparts": [
-          "breakfast"
-        ],
-        "epitaph": "它把位置让给了下一位联名款。",
-        "synthetic": false
-      },
-      {
-        "code": "9900016730",
-        "name": "14.9元超值早餐两件套",
-        "category": "人气热卖",
-        "tags": [
-          "主食可选"
-        ],
-        "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016730_320.gif",
-        "status": "gone",
-        "first_seen": "2026-12-01T08:15:14+08:00",
-        "last_seen": "2026-12-08T08:40:26+08:00",
-        "days_alive": 8,
-        "first_price_cents": 1490,
-        "last_price_cents": 1490,
-        "price_changes": [],
-        "dayparts": [
-          "breakfast"
         ],
         "epitaph": "如果你还记得它，它就没有真正下架。",
         "synthetic": false
@@ -216557,7 +217260,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250430/product/MS_6362_320_1745552987716.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 1150,
         "last_price_cents": 1150,
@@ -216571,6 +217274,27 @@
         ],
         "epitaph": "",
         "synthetic": true
+      },
+      {
+        "code": "9900016730",
+        "name": "14.9元超值早餐两件套",
+        "category": "人气热卖",
+        "tags": [
+          "主食可选"
+        ],
+        "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016730_320.gif",
+        "status": "alive",
+        "first_seen": "2026-12-01T08:15:14+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 10,
+        "first_price_cents": 1490,
+        "last_price_cents": 1490,
+        "price_changes": [],
+        "dayparts": [
+          "breakfast"
+        ],
+        "epitaph": "",
+        "synthetic": false
       },
       {
         "code": "521143",
@@ -216604,8 +217328,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016732_320.gif",
         "status": "alive",
         "first_seen": "2026-11-10T05:33:43+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 30,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 31,
         "first_price_cents": 990,
         "last_price_cents": 990,
         "price_changes": [],
@@ -217005,12 +217729,13 @@
         "name": "【美汁源】“多汁柠柠”",
         "category": "饮品",
         "tags": [
-          "冷饮"
+          "上新",
+          "清爽上新"
         ],
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260807/product/MS_521817_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 1200,
         "last_price_cents": 1200,
@@ -217035,7 +217760,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20240904/product/MS_2430_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 1300,
         "last_price_cents": 1300,
@@ -217228,8 +217953,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_1088_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 950,
         "last_price_cents": 950,
         "price_changes": [],
@@ -217405,6 +218130,27 @@
         "synthetic": true
       },
       {
+        "code": "510041",
+        "name": "冰牛奶中杯",
+        "category": "饮品",
+        "tags": [
+          "冷饮"
+        ],
+        "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_510041_320.png",
+        "status": "alive",
+        "first_seen": "2026-10-25T07:05:23+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
+        "first_price_cents": 1900,
+        "last_price_cents": 1900,
+        "price_changes": [],
+        "dayparts": [
+          "breakfast"
+        ],
+        "epitaph": "",
+        "synthetic": false
+      },
+      {
         "code": "521797",
         "name": "北美招牌牧场酱",
         "category": "蘸酱炸鸡",
@@ -217491,8 +218237,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_514700_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1800,
         "last_price_cents": 1800,
         "price_changes": [],
@@ -217512,8 +218258,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003466_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1560,
         "last_price_cents": 1560,
         "price_changes": [],
@@ -217533,8 +218279,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003424_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1260,
         "last_price_cents": 1260,
         "price_changes": [],
@@ -217554,8 +218300,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_6800_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1500,
         "last_price_cents": 1500,
         "price_changes": [],
@@ -217575,8 +218321,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003457_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1380,
         "last_price_cents": 1380,
         "price_changes": [],
@@ -217596,8 +218342,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003493_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1080,
         "last_price_cents": 1080,
         "price_changes": [],
@@ -217640,8 +218386,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_4989_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1900,
         "last_price_cents": 1900,
         "price_changes": [],
@@ -217661,8 +218407,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003459_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1620,
         "last_price_cents": 1620,
         "price_changes": [],
@@ -217682,8 +218428,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003504_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1320,
         "last_price_cents": 1320,
         "price_changes": [],
@@ -217889,7 +218635,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900008751_320.gif",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 950,
         "last_price_cents": 950,
@@ -217914,8 +218660,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_5888_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1000,
         "last_price_cents": 1000,
         "price_changes": [],
@@ -217935,8 +218681,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003453_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1020,
         "last_price_cents": 1020,
         "price_changes": [],
@@ -217956,8 +218702,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900008094_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 720,
         "last_price_cents": 720,
         "price_changes": [],
@@ -217977,8 +218723,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_513113_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1600,
         "last_price_cents": 1600,
         "price_changes": [],
@@ -217998,8 +218744,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003469_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1440,
         "last_price_cents": 1440,
         "price_changes": [],
@@ -218019,8 +218765,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003429_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1140,
         "last_price_cents": 1140,
         "price_changes": [],
@@ -218041,8 +218787,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G515837_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 500,
         "last_price_cents": 500,
         "price_changes": [],
@@ -218254,8 +219000,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_5889_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1100,
         "last_price_cents": 1100,
         "price_changes": [],
@@ -218275,8 +219021,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003451_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1080,
         "last_price_cents": 1080,
         "price_changes": [],
@@ -218296,8 +219042,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003455_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 780,
         "last_price_cents": 780,
         "price_changes": [],
@@ -218340,8 +219086,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522022_320.gif",
         "status": "alive",
         "first_seen": "2026-11-02T16:07:17+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 38,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 39,
         "first_price_cents": 990,
         "last_price_cents": 990,
         "price_changes": [],
@@ -218560,8 +219306,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_505235_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 950,
         "last_price_cents": 950,
         "price_changes": [],
@@ -218717,7 +219463,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G515520_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 1150,
         "last_price_cents": 1150,
@@ -218743,8 +219489,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900008745_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1200,
         "last_price_cents": 1200,
         "price_changes": [],
@@ -218907,8 +219653,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522167_320.png",
         "status": "alive",
         "first_seen": "2026-12-08T08:40:26+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 2,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 3,
         "first_price_cents": 1800,
         "last_price_cents": 1800,
         "price_changes": [],
@@ -218928,8 +219674,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017156_320.png",
         "status": "alive",
         "first_seen": "2026-12-08T08:40:26+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 2,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 3,
         "first_price_cents": 1554,
         "last_price_cents": 1554,
         "price_changes": [],
@@ -218949,8 +219695,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017152_320.png",
         "status": "alive",
         "first_seen": "2026-12-08T08:40:26+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 2,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 3,
         "first_price_cents": 1260,
         "last_price_cents": 1260,
         "price_changes": [],
@@ -218971,8 +219717,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_522166_320.png",
         "status": "alive",
         "first_seen": "2026-12-08T08:40:26+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 2,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 3,
         "first_price_cents": 2200,
         "last_price_cents": 2200,
         "price_changes": [],
@@ -218992,8 +219738,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017155_320.png",
         "status": "alive",
         "first_seen": "2026-12-08T08:40:26+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 2,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 3,
         "first_price_cents": 1794,
         "last_price_cents": 1794,
         "price_changes": [],
@@ -219013,8 +219759,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900017151_320.png",
         "status": "alive",
         "first_seen": "2026-12-08T08:40:26+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 2,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 3,
         "first_price_cents": 1500,
         "last_price_cents": 1500,
         "price_changes": [],
@@ -219105,8 +219851,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900008752_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 850,
         "last_price_cents": 850,
         "price_changes": [],
@@ -219122,15 +219868,15 @@
       {
         "code": "515946",
         "name": "浓浓黑巧（冰/热）",
-        "category": "麦咖啡™",
+        "category": "人气热卖",
         "tags": [
           "限定特惠"
         ],
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20261008/product/MS_G515945_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1390,
         "last_price_cents": 1390,
         "price_changes": [],
@@ -219524,8 +220270,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_513112_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1550,
         "last_price_cents": 1550,
         "price_changes": [],
@@ -219545,8 +220291,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003468_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1410,
         "last_price_cents": 1410,
         "price_changes": [],
@@ -219566,8 +220312,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003428_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1110,
         "last_price_cents": 1110,
         "price_changes": [],
@@ -219587,8 +220333,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_1254_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1000,
         "last_price_cents": 1000,
         "price_changes": [],
@@ -219608,8 +220354,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003449_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1020,
         "last_price_cents": 1020,
         "price_changes": [],
@@ -219629,8 +220375,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003456_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 720,
         "last_price_cents": 720,
         "price_changes": [],
@@ -219716,8 +220462,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G5073941_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1900,
         "last_price_cents": 1900,
         "price_changes": [],
@@ -219851,8 +220597,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_502773_320.png",
         "status": "alive",
         "first_seen": "2026-11-10T05:33:43+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 30,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 31,
         "first_price_cents": 1800,
         "last_price_cents": 1800,
         "price_changes": [],
@@ -219872,8 +220618,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003465_320.gif",
         "status": "alive",
         "first_seen": "2026-11-10T05:33:43+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 30,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 31,
         "first_price_cents": 1560,
         "last_price_cents": 1560,
         "price_changes": [],
@@ -219893,8 +220639,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003425_320.gif",
         "status": "alive",
         "first_seen": "2026-11-10T05:33:43+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 30,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 31,
         "first_price_cents": 1260,
         "last_price_cents": 1260,
         "price_changes": [],
@@ -219915,8 +220661,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250709/product/MS_5022_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1800,
         "last_price_cents": 1800,
         "price_changes": [],
@@ -219936,8 +220682,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900003458_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1560,
         "last_price_cents": 1560,
         "price_changes": [],
@@ -219957,8 +220703,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003491_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1260,
         "last_price_cents": 1260,
         "price_changes": [],
@@ -219978,8 +220724,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_5024_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1400,
         "last_price_cents": 1400,
         "price_changes": [],
@@ -219999,8 +220745,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003454_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1320,
         "last_price_cents": 1320,
         "price_changes": [],
@@ -220020,8 +220766,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900003423_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1020,
         "last_price_cents": 1020,
         "price_changes": [],
@@ -220041,8 +220787,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G4437_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1300,
         "last_price_cents": 1300,
         "price_changes": [],
@@ -220181,8 +220927,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900013411_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1560,
         "last_price_cents": 1560,
         "price_changes": [],
@@ -220202,7 +220948,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20240904/product/MS_3757_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 750,
         "last_price_cents": 750,
@@ -220227,7 +220973,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20240731/product/MS_3755_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 1050,
         "last_price_cents": 1050,
@@ -220245,15 +220991,16 @@
       {
         "code": "522081",
         "name": "经典布朗尼风味麦旋风",
-        "category": "人气热卖",
+        "category": "小食甜品 /其他",
         "tags": [
+          "上新",
           "第二份半价"
         ],
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G522081_320.gif",
         "status": "alive",
         "first_seen": "2026-11-30T18:27:16+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 10,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 11,
         "first_price_cents": 1650,
         "last_price_cents": 1650,
         "price_changes": [],
@@ -220277,8 +221024,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G9900008754_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1550,
         "last_price_cents": 1550,
         "price_changes": [],
@@ -220348,8 +221095,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250506/product/MS_4825_320_1745825068180.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 850,
         "last_price_cents": 850,
         "price_changes": [],
@@ -220369,8 +221116,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_2631_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 850,
         "last_price_cents": 850,
         "price_changes": [],
@@ -220388,8 +221135,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900012729_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 660,
         "last_price_cents": 660,
         "price_changes": [],
@@ -220409,8 +221156,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900003728_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1700,
         "last_price_cents": 1700,
         "price_changes": [],
@@ -220501,8 +221248,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260824/product/MS_521315_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1300,
         "last_price_cents": 1300,
         "price_changes": [],
@@ -220522,8 +221269,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_9900011873_320.png",
         "status": "alive",
         "first_seen": "2026-10-25T05:05:05+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1140,
         "last_price_cents": 1140,
         "price_changes": [],
@@ -221216,7 +221963,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_3505_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 850,
         "last_price_cents": 1150,
@@ -221304,7 +222051,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G515280_320.png",
         "status": "alive",
         "first_seen": "2026-11-24T19:30:47+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 17,
         "first_price_cents": 950,
         "last_price_cents": 950,
@@ -221395,7 +222142,7 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_G3010_320.png",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 850,
         "last_price_cents": 950,
@@ -221714,8 +222461,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_521998_320.png",
         "status": "alive",
         "first_seen": "2026-11-10T05:33:43+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 30,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 31,
         "first_price_cents": 1300,
         "last_price_cents": 1300,
         "price_changes": [],
@@ -221735,8 +222482,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/ProductPool/product/MS_9900016733_320.png",
         "status": "alive",
         "first_seen": "2026-11-10T05:33:43+08:00",
-        "last_seen": "2026-12-09T06:32:36+08:00",
-        "days_alive": 30,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 31,
         "first_price_cents": 1140,
         "last_price_cents": 1140,
         "price_changes": [],
@@ -221821,12 +222568,13 @@
         "name": "鲜萃咖啡",
         "category": "麦咖啡™",
         "tags": [
+          "麦咖啡™咖啡",
           "鲜萃咖啡"
         ],
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250324/product/MS_G520688_320.gif",
         "status": "alive",
         "first_seen": "2026-09-26T12:00:00+08:00",
-        "last_seen": "2026-12-10T04:38:43+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
         "days_alive": 76,
         "first_price_cents": 950,
         "last_price_cents": 950,
@@ -221941,16 +222689,15 @@
       {
         "code": "507409",
         "name": "麦咖啡™奶铁",
-        "category": "麦咖啡™",
+        "category": "人气热卖",
         "tags": [
-          "限定特惠",
           "更奶更浓"
         ],
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_G507372_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1390,
         "last_price_cents": 1390,
         "price_changes": [],
@@ -221959,6 +222706,49 @@
           "breakfast",
           "dinner",
           "late-night"
+        ],
+        "epitaph": "",
+        "synthetic": false
+      },
+      {
+        "code": "507328",
+        "name": "麦咖啡™热奶铁中杯",
+        "category": "饮品",
+        "tags": [
+          "热饮",
+          "更奶更浓"
+        ],
+        "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250521/product/MS_507328_320.png",
+        "status": "alive",
+        "first_seen": "2026-10-25T07:05:23+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
+        "first_price_cents": 1390,
+        "last_price_cents": 1390,
+        "price_changes": [],
+        "dayparts": [
+          "breakfast"
+        ],
+        "epitaph": "",
+        "synthetic": false
+      },
+      {
+        "code": "507368",
+        "name": "麦咖啡™热美式中杯",
+        "category": "饮品",
+        "tags": [
+          "热饮"
+        ],
+        "image": "https://menu-img.mcd.cn/pcm/prod/menu/20250521/product/MS_507368_320.png",
+        "status": "alive",
+        "first_seen": "2026-10-25T07:05:23+08:00",
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
+        "first_price_cents": 1190,
+        "last_price_cents": 1190,
+        "price_changes": [],
+        "dayparts": [
+          "breakfast"
         ],
         "epitaph": "",
         "synthetic": false
@@ -221973,8 +222763,8 @@
         "image": "https://menu-img.mcd.cn/pcm/prod/menu/20260422/product/MS_G507374_320.gif",
         "status": "alive",
         "first_seen": "2026-10-25T07:05:23+08:00",
-        "last_seen": "2026-12-09T21:27:39+08:00",
-        "days_alive": 46,
+        "last_seen": "2026-12-10T09:39:07+08:00",
+        "days_alive": 47,
         "first_price_cents": 1190,
         "last_price_cents": 1190,
         "price_changes": [],
